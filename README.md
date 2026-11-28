@@ -1,7 +1,5 @@
-# FLIPKART GRID 6.0 - ROBOTICS CHALLENGE
-## SOLUTION BY TEAM SABARI132005
 
-
+# Object Detection Text Extraction and Freshness Detection
 
 ## Table of contents
 
@@ -117,9 +115,6 @@
 
   ![](assets/real-time2.png) 
 
-## Database Storage
-
-- you can see the product details in 
 ## Author
 
 - Sabari Vadivelan S (Team Leader) - Contact Gmail [sabari132005@gmail.com]()
